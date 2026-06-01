@@ -7,7 +7,10 @@ module.exports.addBlog = (req, res) => {
     return new Blog({
         title,
         content,
-        author: req.user.id,
+        author: {
+            username: req.user.username,
+            email: req.user.email
+        },
     }).save()
     .then((result) => res.status(201).send(result))
     .catch((err) => auth.errorHandler(err, req, res));

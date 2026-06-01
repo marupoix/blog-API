@@ -10,7 +10,8 @@ const blogSchema = new mongoose.Schema({
         required: [true, "Content is Required"],
     },
     author: {
-        type: String,
+        username: String,
+        email: String,
     },
     comments: {
         type: Array,
