@@ -3,9 +3,9 @@ const blogController = require("../controllers/blog");
 const { verify, verifyAdmin } = require("../auth");
 const router = express.Router();
 
-router.post("/addBlog", verify, verifyAdmin, blogController.addBlog);
+router.post("/addBlog", verify, blogController.addBlog);
 
-router.patch("/updateBlog/:id", verify, verifyAdmin, blogController.updateBlog);
+router.patch("/updateBlog/:id", verify, blogController.updateBlog);
 
 router.delete("/deleteBlog/:id", verify, verifyAdmin, blogController.deleteBlog);
 
