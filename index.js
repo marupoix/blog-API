@@ -27,7 +27,7 @@ mongoose.connection.once("open", () => {
 const blogRoutes = require("./routes/blog");
 const userRoutes = require("./routes/user");
 
-app.use("/blogs", blogRoutes);
+app.use("/posts", blogRoutes);
 app.use("/users", userRoutes);
 
 if(require.main === module){
